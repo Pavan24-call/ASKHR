@@ -1,0 +1,322 @@
+[
+ {
+  "id": "q01",
+  "question": "How many days of annual leave do I get each year?",
+  "source": "leave_policy.pdf",
+  "evidence": "24 days of paid annual leave",
+  "reference": "Each full-time employee gets 24 days of paid Annual Leave per calendar year, accrued at 2 days per month.",
+  "type": "natural"
+ },
+ {
+  "id": "q02",
+  "question": "How many unused leave days can I carry forward to next year?",
+  "source": "leave_policy.pdf",
+  "evidence": "up to 10 unused annual leave days",
+  "reference": "Up to 10 unused Annual Leave days can be carried forward; any balance above 10 days lapses on 31 December.",
+  "type": "natural"
+ },
+ {
+  "id": "q03",
+  "question": "When do I need a medical certificate for sick leave?",
+  "source": "leave_policy.pdf",
+  "evidence": "exceeds 2 consecutive days",
+  "reference": "A medical certificate from a registered medical practitioner is required if sick leave exceeds 2 consecutive days.",
+  "type": "natural"
+ },
+ {
+  "id": "q04",
+  "question": "How long is maternity leave for my first child?",
+  "source": "leave_policy.pdf",
+  "evidence": "26 weeks of paid maternity leave",
+  "reference": "Female employees get 26 weeks of paid maternity leave for the first two children.",
+  "type": "natural"
+ },
+ {
+  "id": "q05",
+  "question": "How many days of paternity leave are available and by when must they be taken?",
+  "source": "leave_policy.pdf",
+  "evidence": "10 working days of paid paternity leave",
+  "reference": "10 working days of paid paternity leave, to be taken within 6 months of the child's birth.",
+  "type": "natural"
+ },
+ {
+  "id": "q06",
+  "question": "What is the maximum number of casual leave days I can take at a time?",
+  "source": "leave_policy.pdf",
+  "evidence": "maximum of 3 consecutive days",
+  "reference": "A maximum of 3 consecutive days of Casual Leave may be taken at a time.",
+  "type": "natural"
+ },
+ {
+  "id": "q07",
+  "question": "How long do I have to use my compensatory off?",
+  "source": "leave_policy.pdf",
+  "evidence": "within 60 days of being earned",
+  "reference": "Compensatory off must be used within 60 days of being earned.",
+  "type": "natural"
+ },
+ {
+  "id": "q08",
+  "question": "How many days of bereavement leave do I get?",
+  "source": "leave_policy.pdf",
+  "evidence": "5 paid days on the death",
+  "reference": "5 paid days on the death of an immediate family member.",
+  "type": "natural"
+ },
+ {
+  "id": "q09",
+  "question": "Who is allowed to fly business class?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "director level and above",
+  "reference": "Business class is allowed only for flights longer than 6 hours and only for Director level and above, or with written VP approval.",
+  "type": "natural"
+ },
+ {
+  "id": "q10",
+  "question": "What is the hotel cost limit per night in Hyderabad?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "hyderabad, kolkata and pune): inr 8,000",
+  "reference": "The hotel limit in metro cities including Hyderabad is INR 8,000 per night, excluding taxes.",
+  "type": "natural"
+ },
+ {
+  "id": "q11",
+  "question": "Which form is needed for international travel approval?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "form t-12",
+  "reference": "Form T-12 (International Travel Authorisation), signed by the Department Head, requested at least 21 days before departure.",
+  "type": "natural"
+ },
+ {
+  "id": "q12",
+  "question": "What is the deadline to submit expense claims after a trip?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "within 15 days of completing the trip",
+  "reference": "Submit claims in ExpenseHub within 15 days of completing the trip; claims after 30 days are rejected unless a VP approves.",
+  "type": "natural"
+ },
+ {
+  "id": "q13",
+  "question": "Do I need a receipt for small expenses?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "any expense above inr 500",
+  "reference": "Original receipts or e-invoices are mandatory for any expense above INR 500.",
+  "type": "natural"
+ },
+ {
+  "id": "q14",
+  "question": "What is the mileage rate if I use my own car for business?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "inr 12 per km",
+  "reference": "INR 12 per km for a personal car and INR 5 per km for a two-wheeler.",
+  "type": "natural"
+ },
+ {
+  "id": "q15",
+  "question": "How much travel advance can I request before a trip?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "up to 80% of the estimated trip cost",
+  "reference": "An advance of up to 80% of the estimated trip cost, to be settled within 15 days of return.",
+  "type": "natural"
+ },
+ {
+  "id": "q16",
+  "question": "What is the daily meal allowance for international travel?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "usd 60 per day",
+  "reference": "USD 60 per day for international travel.",
+  "type": "natural"
+ },
+ {
+  "id": "q17",
+  "question": "What is the sum insured under the group health insurance?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "family floater sum insured of inr 5,00,000",
+  "reference": "A family floater sum insured of INR 5,00,000 for the employee, spouse and up to 2 dependent children.",
+  "type": "natural"
+ },
+ {
+  "id": "q18",
+  "question": "Are pre-existing conditions covered by the health policy?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "covered from day one with no waiting period",
+  "reference": "Yes, pre-existing conditions are covered from day one with no waiting period.",
+  "type": "natural"
+ },
+ {
+  "id": "q19",
+  "question": "How early must I inform the TPA about a planned hospital admission?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "at least 48 hours before admission",
+  "reference": "At least 48 hours before admission for planned hospitalisation; emergencies within 24 hours.",
+  "type": "natural"
+ },
+ {
+  "id": "q20",
+  "question": "How much maternity cover does insurance provide for a caesarean delivery?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "inr 1,00,000 for caesarean",
+  "reference": "Up to INR 1,00,000 for caesarean delivery, with no waiting period.",
+  "type": "natural"
+ },
+ {
+  "id": "q21",
+  "question": "When is the annual open enrolment window for insurance?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "1 to 15 november",
+  "reference": "1 to 15 November, with changes taking effect on 1 December.",
+  "type": "natural"
+ },
+ {
+  "id": "q22",
+  "question": "How many free counselling sessions can I use per year?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "6 free confidential counselling sessions",
+  "reference": "6 free confidential counselling sessions per year through the Employee Assistance Programme.",
+  "type": "natural"
+ },
+ {
+  "id": "q23",
+  "question": "What is the room rent cap per day under the insurance?",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "inr 5,000 per day",
+  "reference": "Room rent is capped at INR 5,000 per day and ICU charges at INR 10,000 per day.",
+  "type": "natural"
+ },
+ {
+  "id": "q24",
+  "question": "How many days a week do I have to work from the office?",
+  "source": "remote_work_policy.pdf",
+  "evidence": "3 days per week",
+  "reference": "3 days per week, with Tuesday, Wednesday and Thursday as anchor days.",
+  "type": "natural"
+ },
+ {
+  "id": "q25",
+  "question": "Can I work from abroad?",
+  "source": "remote_work_policy.pdf",
+  "evidence": "not permitted without approval from hr and finance",
+  "reference": "Not without approval from HR and Finance after a tax and legal review, requested at least 45 days in advance.",
+  "type": "natural"
+ },
+ {
+  "id": "q26",
+  "question": "What is the monthly work from home allowance?",
+  "source": "remote_work_policy.pdf",
+  "evidence": "inr 2,000 per month",
+  "reference": "INR 2,000 per month for broadband and utilities.",
+  "type": "natural"
+ },
+ {
+  "id": "q27",
+  "question": "By what time must I report an unplanned absence?",
+  "source": "leave_policy.pdf",
+  "evidence": "before 10:00 am on the first day",
+  "reference": "Before 10:00 AM on the first day of absence.",
+  "type": "natural"
+ },
+ {
+  "id": "q28",
+  "question": "Which number do I call for travel emergencies abroad?",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "+91-40-5550-0199",
+  "reference": "Call the 24x7 travel assistance line at +91-40-5550-0199 and notify HR within 24 hours.",
+  "type": "natural"
+ },
+ {
+  "id": "q29",
+  "type": "exact",
+  "question": "HR-LV-004",
+  "source": "leave_policy.pdf",
+  "evidence": "policy no. hr-lv-004",
+  "reference": "This is the Leave Policy, effective 1 January 2025."
+ },
+ {
+  "id": "q30",
+  "type": "exact",
+  "question": "HR-WK-011",
+  "source": "remote_work_policy.pdf",
+  "evidence": "policy no. hr-wk-011",
+  "reference": "This is the Hybrid and Remote Work Policy."
+ },
+ {
+  "id": "q31",
+  "type": "exact",
+  "question": "Form T-12",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "form t-12 (international travel authorisation)",
+  "reference": "Form T-12 is the International Travel Authorisation signed by the Department Head."
+ },
+ {
+  "id": "q32",
+  "type": "exact",
+  "question": "MediAssist",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "through the tpa mediassist",
+  "reference": "MediAssist is the TPA through which cashless treatment is provided at network hospitals."
+ },
+ {
+  "id": "q33",
+  "type": "exact",
+  "question": "+91-40-5550-0199",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "+91-40-5550-0199",
+  "reference": "The 24x7 travel assistance line for emergencies abroad."
+ },
+ {
+  "id": "q34",
+  "type": "exact",
+  "question": "AC 2-tier 2A overnight rail",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "ac 2-tier (2a)",
+  "reference": "Employees may travel by AC 2-tier (2A) on overnight journeys."
+ },
+ {
+  "id": "q35",
+  "type": "exact",
+  "question": "Employee Assistance Programme sessions",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "6 free confidential counselling sessions",
+  "reference": "6 free confidential counselling sessions per year."
+ },
+ {
+  "id": "q36",
+  "type": "exact",
+  "question": "PeopleHub public holidays list December",
+  "source": "leave_policy.pdf",
+  "evidence": "published on peoplehub every december",
+  "reference": "The public holiday list is published on PeopleHub every December."
+ },
+ {
+  "id": "q37",
+  "type": "exact",
+  "question": "INR 3,000 per person client meal",
+  "source": "travel_expense_policy.pdf",
+  "evidence": "inr 3,000 per person per meal",
+  "reference": "Client meals are reimbursed up to INR 3,000 per person per meal with prior manager approval."
+ },
+ {
+  "id": "q38",
+  "type": "exact",
+  "question": "IT Service Desk lost laptop",
+  "source": "remote_work_policy.pdf",
+  "evidence": "reported to the it service desk within 24 hours",
+  "reference": "Lost or stolen equipment must be reported to the IT Service Desk within 24 hours."
+ },
+ {
+  "id": "q39",
+  "type": "exact",
+  "question": "super top-up INR 10,00,000",
+  "source": "health_insurance_policy.pdf",
+  "evidence": "super top-up of inr 5,00,000 or inr 10,00,000",
+  "reference": "Employees can buy a voluntary super top-up of INR 5,00,000 or INR 10,00,000 at their own cost."
+ },
+ {
+  "id": "q40",
+  "type": "exact",
+  "question": "anchor days Tuesday Wednesday Thursday",
+  "source": "remote_work_policy.pdf",
+  "evidence": "tuesday, wednesday and thursday are anchor days",
+  "reference": "Tuesday, Wednesday and Thursday are anchor days."
+ }
+]
